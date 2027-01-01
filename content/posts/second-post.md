@@ -6,9 +6,9 @@ title = 'My Second Blog'
 
 Hi there!
 
-    I'm learning way to publish a new post. So of course this is the post for testing purpose.
+I'm learning way to publish a new post. So of course this is the post for testing purpose.
 
-    Have a nice day!
+Have a nice day!
 
 --- Coen
 
