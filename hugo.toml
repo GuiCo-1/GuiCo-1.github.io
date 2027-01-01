@@ -1,5 +1,5 @@
-baseURL = "https://GuiCo.com/"
-locale = "zh-cn"
+baseURL = "https://GuiCo-1.github.io/"
+locale = "en"
 defaultContentLanguage = "zh"
 title = "GuiCo Blog"
 theme = "pixel-blog-hugo"
