@@ -182,7 +182,7 @@
     <div class="container">
       
   <section class="hero">
-  <div class="hero__grid hero__grid--single" data-hero-grid data-hero-images='[&#34;http://localhost:1313/random/gai-fan.jpg&#34;,&#34;http://localhost:1313/random/shabuyo.jpg&#34;,&#34;http://localhost:1313/random/mall.jpg&#34;,&#34;http://localhost:1313/random/loklok.jpg&#34;,&#34;http://localhost:1313/random/pan-mee.jpg&#34;,&#34;http://localhost:1313/random/nasi-lemak.jpg&#34;,&#34;http://localhost:1313/random/ice-cream.jpg&#34;]'>
+  <div class="hero__grid hero__grid--single" data-hero-grid data-hero-images='[&#34;/random/gai-fan.jpg&#34;,&#34;/random/shabuyo.jpg&#34;,&#34;/random/mall.jpg&#34;,&#34;/random/loklok.jpg&#34;,&#34;/random/pan-mee.jpg&#34;,&#34;/random/nasi-lemak.jpg&#34;,&#34;/random/ice-cream.jpg&#34;]'>
     <div class="hero__main">
       
       <p class="hero__eyebrow">
@@ -246,8 +246,8 @@
       <div class="hero-photo-frame" data-hero-frame style="--hero-frame-color: #2b4f67;">
         <img
           id="hero-random-photo"
-          src="http://localhost:1313/random/gai-fan.jpg"
-          onerror="this.onerror=null;this.src='http:\/\/localhost:1313\/images\/zoro-pfp2.jpg';"
+          src="/random/gai-fan.jpg"
+          onerror="this.onerror=null;this.src='\/images\/zoro-pfp2.jpg';"
           alt="鬼鬼Coen"
         />
       </div>
@@ -258,7 +258,8 @@
 </section>
 
 <style>
-  .hero__grid {
+  .hero__grid,
+  .hero__grid.hero__grid--single {
     display: grid;
     grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.85fr);
     gap: 2.5rem;
@@ -267,10 +268,12 @@
 
   .hero__media-col {
     position: relative;
-    display: flex;
+    display: flex !important;
     justify-content: center;
     width: 100%;
     min-width: 260px;
+    visibility: visible;
+    opacity: 1;
   }
 
   .hero-photo-frame {
@@ -291,7 +294,8 @@
   }
 
   @media (max-width: 900px) {
-    .hero__grid {
+    .hero__grid,
+    .hero__grid.hero__grid--single {
       grid-template-columns: 1fr;
     }
     .hero-photo-frame {
