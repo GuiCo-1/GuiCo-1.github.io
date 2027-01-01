@@ -113,21 +113,32 @@
 
 <script>
 (() => {
-  const grid = document.querySelector("[data-hero-grid]");
-  if (!grid) return;
+  const switchHeroPhoto = () => {
+    const grid = document.querySelector("[data-hero-grid]");
+    const imgEl = document.getElementById("hero-random-photo");
+    if (!grid || !imgEl) return;
 
-  const imgEl = document.getElementById("hero-random-photo");
-  let images = [];
-  try {
-    images = JSON.parse(grid.dataset.heroImages || "[]");
-  } catch (_) {}
+    let images = [];
+    try {
+      images = JSON.parse(grid.dataset.heroImages || "[]");
+    } catch (_) {}
 
-  if (imgEl && Array.isArray(images) && images.length > 0) {
+    if (!Array.isArray(images) || images.length === 0) return;
+
     const lastSrc = sessionStorage.getItem("heroLastPhoto");
     const pool = images.length > 1 ? images.filter((u) => u !== lastSrc) : images;
     const picked = pool[Math.floor(Math.random() * pool.length)];
-    imgEl.src = picked;
+
+    if (picked && imgEl.getAttribute("src") !== picked) {
+      imgEl.src = picked;
+    }
     sessionStorage.setItem("heroLastPhoto", picked);
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", switchHeroPhoto, { once: true });
+  } else {
+    switchHeroPhoto();
   }
 })();
 </script>
