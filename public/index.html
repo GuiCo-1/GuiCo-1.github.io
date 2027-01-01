@@ -250,7 +250,12 @@
 
     <div class="hero__media-col">
       <div class="hero-photo-frame" data-hero-frame style="--hero-frame-color: #2b4f67;">
-        <img id="hero-random-photo" src="/random/gai-fan.jpg" alt="鬼鬼Coen" />
+        <img
+          id="hero-random-photo"
+          src="/random/gai-fan.jpg"
+          onerror="this.onerror=null;this.src='\/images\/zoro-pfp2.jpg';"
+          alt="鬼鬼Coen"
+        />
       </div>
     </div>
 
@@ -263,13 +268,15 @@
     display: grid;
     grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.85fr);
     gap: 2.5rem;
-    align-items: start;
+    align-items: center;
   }
 
   .hero__media-col {
     position: relative;
     display: flex;
     justify-content: center;
+    width: 100%;
+    min-width: 260px;
   }
 
   .hero-photo-frame {
@@ -279,7 +286,7 @@
     padding: 14px;
     background: var(--hero-frame-color, #2b4f67);
     box-sizing: border-box;
-    will-change: transform;
+    display: block;
   }
 
   .hero-photo-frame img {
@@ -294,7 +301,6 @@
       grid-template-columns: 1fr;
     }
     .hero-photo-frame {
-      transform: none !important;
       max-width: 340px;
     }
   }
@@ -318,30 +324,6 @@
     imgEl.src = picked;
     sessionStorage.setItem("heroLastPhoto", picked);
   }
-
-  const descBox = grid.querySelector("[data-hero-desc]");
-  const frameBox = grid.querySelector("[data-hero-frame]");
-  if (!descBox || !frameBox) return;
-
-  const syncCenter = () => {
-    if (window.matchMedia("(max-width: 900px)").matches) {
-      frameBox.style.transform = "";
-      return;
-    }
-    frameBox.style.transform = "translateY(0px)";
-    const descRect = descBox.getBoundingClientRect();
-    const frameRect = frameBox.getBoundingClientRect();
-    const deltaY = (descRect.top + descRect.height / 2) - (frameRect.top + frameRect.height / 2);
-    frameBox.style.transform = `translateY(${Math.round(deltaY)}px)`;
-  };
-
-  const ro = new ResizeObserver(syncCenter);
-  ro.observe(descBox);
-  ro.observe(frameBox);
-  window.addEventListener("load", syncCenter);
-  window.addEventListener("resize", syncCenter);
-  if (imgEl) imgEl.addEventListener("load", syncCenter);
-  syncCenter();
 })();
 </script>
 
