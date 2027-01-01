@@ -3,9 +3,9 @@
   <channel>
     <title>GuiCo Blog :: </title>
     <link>http://localhost:1313/posts/</link>
-    <description>Recent content — pixel-blog-hugo theme · demo site</description>
+    <description>Recent content — pixel-blog-hugo 主题 · 示例站点</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
+    <language>zh-cn</language>
     
     <lastBuildDate>Fri, 01 Jan 2027 16:11:10 +0800</lastBuildDate>
     <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />

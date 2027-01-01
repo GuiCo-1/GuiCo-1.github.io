@@ -3,9 +3,9 @@
   <channel>
     <title>GuiCo Blog :: Tags</title>
     <link>http://localhost:1313/tags/</link>
-    <description>Recent content — pixel-blog-hugo theme · demo site</description>
+    <description>Recent content — pixel-blog-hugo 主题 · 示例站点</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
+    <language>zh-cn</language>
     
     
     <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
