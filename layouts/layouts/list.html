@@ -1,0 +1,32 @@
+{{ define "main" }}
+  {{- $title := .Title -}}
+  {{- if and (not $title) (eq .Section "posts") -}}
+    {{- $title = i18n "navPosts" | default "博客" -}}
+  {{- end -}}
+  {{- if not $title -}}
+    {{- with .Section -}}{{- $title = . | humanize | title -}}{{- else -}}{{- $title = site.Title -}}{{- end -}}
+  {{- end -}}
+  <header class="section-head">
+    <div>
+      <h1>{{ $title }}</h1>
+      {{ with .Description }}<p class="section-head__more">{{ . }}</p>{{ end }}
+    </div>
+  </header>
+
+  {{ $paginator := .Paginate .Pages }}
+  <ul class="post-list">
+    {{ range $paginator.Pages }}
+      {{ partial "post-card.html" (dict "page" . "level" 2) }}
+    {{ else }}
+      <li class="post-list__empty">
+        <p class="post-list__empty-title">{{ i18n "noPostsTitle" | default "还没有文章" }}</p>
+        <p class="post-list__empty-desc">{{ i18n "noPostsDesc" | default "这里还没有发布内容，敬请期待。" }}</p>
+        {{ if eq hugo.Environment "development" }}
+        <p class="post-list__empty-hint">{{ i18n "noPostsHint" | default "本地提示：运行 hugo new posts/first-post.md 开始写第一篇。" }}</p>
+        {{ end }}
+      </li>
+    {{ end }}
+  </ul>
+
+  {{ partial "pagination.html" . }}
+{{ end }}

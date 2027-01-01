@@ -1,0 +1,22 @@
+{{- $tags := .Params.tags -}}
+{{- $related := slice -}}
+{{- $sections := partial "main-sections.html" . -}}
+{{- with $tags -}}
+  {{- $current := $.RelPermalink -}}
+  {{- range where site.RegularPages "Section" "in" $sections -}}
+    {{- $item := . -}}
+    {{- if ne $item.RelPermalink $current -}}
+      {{- with $item.Params.tags -}}
+        {{- if intersect . $tags -}}{{- $related = $related | append $item -}}{{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with first 3 $related }}
+<section class="related">
+  <h2 class="related__title">{{ i18n "relatedPosts" | default "相关文章" }}</h2>
+  <ul class="post-list">
+    {{ range . }}{{ partial "post-card.html" (dict "page" . "level" 3) }}{{ end }}
+  </ul>
+</section>
+{{ end }}

@@ -1,0 +1,8 @@
+{{- with .TableOfContents -}}
+{{- if ne . "" -}}
+<nav class="toc pixel-panel" aria-label="{{ i18n "toc" | default "目录" }}">
+  <p class="toc__title">{{ i18n "toc" | default "目录" }}</p>
+  {{ . }}
+</nav>
+{{- end -}}
+{{- end -}}

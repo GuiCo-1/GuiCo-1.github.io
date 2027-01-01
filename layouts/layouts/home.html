@@ -1,0 +1,21 @@
+{{ define "main" }}
+  {{ partial "hero.html" . }}
+
+  {{ partial "tech-stack.html" . }}
+
+  {{ $sections := partial "main-sections.html" . }}
+  {{ $posts := where site.RegularPages "Section" "in" $sections }}
+  {{ with $posts }}
+  <section class="home-section">
+    <div class="section-head">
+      <h2>{{ i18n "latestPosts" | default "最新文章" }}</h2>
+      <a class="section-head__more" href="{{ partial "main-section-url.html" . }}">{{ i18n "allPosts" | default "全部文章" }} →</a>
+    </div>
+    <ul class="post-list">
+      {{ range first (site.Params.homePosts | default 6) . }}
+        {{ partial "post-card.html" (dict "page" . "level" 3) }}
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+{{ end }}

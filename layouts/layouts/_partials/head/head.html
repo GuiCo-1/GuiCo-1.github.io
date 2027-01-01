@@ -1,0 +1,19 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f4f8" data-theme-color>
+{{- $pageTitle := .Title -}}
+{{- if and (not $pageTitle) (eq .Section "posts") -}}
+  {{- $pageTitle = i18n "navPosts" | default "博客" -}}
+{{- end -}}
+{{- if and (not $pageTitle) (eq .Layout "archives") -}}
+  {{- $pageTitle = i18n "navArchives" | default "归档" -}}
+{{- end -}}
+{{- if not $pageTitle -}}
+  {{- with .Section -}}{{- $pageTitle = . | humanize | title -}}{{- else -}}{{- $pageTitle = site.Title -}}{{- end -}}
+{{- end -}}
+<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $pageTitle }} · {{ site.Title }}{{ end }}</title>
+{{ partial "head/theme-init.html" . }}
+{{ partial "head/meta.html" . }}
+{{ partial "head/schema.html" . }}
+{{ partial "head/styles.html" . }}

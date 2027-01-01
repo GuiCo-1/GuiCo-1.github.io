@@ -1,0 +1,133 @@
+{{- $hero := site.Params.hero | default dict -}}
+{{- $projects := where site.RegularPages "Section" "projects" -}}
+{{- $frameColor := $hero.hero_frame_color | default "#2b4f67" -}}
+{{- $heroImages := slice -}}
+{{- if fileExists "static/random" -}}
+  {{- range readDir "static/random" -}}
+    {{- if not .IsDir -}}
+      {{- $ext := lower (path.Ext .Name) -}}
+      {{- if or (eq $ext ".jpg") (eq $ext ".jpeg") (eq $ext ".png") (eq $ext ".webp") (eq $ext ".gif") -}}
+        {{- $heroImages = $heroImages | append (printf "random/%s" .Name | relURL) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $fallbackImg := ($hero.title_icon | default "images/zoro-pfp2.jpg") | relURL -}}
+
+<section class="hero">
+  <div class="hero__grid{{ if not $projects }} hero__grid--single{{ end }}" data-hero-grid data-hero-images='{{ $heroImages | jsonify | safeHTMLAttr }}'>
+    <div class="hero__main">
+      {{ with $hero.eyebrow }}
+      <p class="hero__eyebrow">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v4"></path>
+          <path d="M12 17v4"></path>
+          <path d="m5.6 5.6 2.8 2.8"></path>
+          <path d="m15.6 15.6 2.8 2.8"></path>
+          <path d="M3 12h4"></path>
+          <path d="M17 12h4"></path>
+          <path d="m5.6 18.4 2.8-2.8"></path>
+          <path d="m15.6 8.4 2.8-2.8"></path>
+        </svg>
+        {{ . }}
+      </p>
+      {{ end }}
+
+      <h1 class="hero__title">{{ $hero.title | default site.Title }}</h1>
+
+      {{ with $hero.tagline }}<p class="hero__tagline">{{ . }}</p>{{ end }}
+
+      {{ with $hero.intro }}<div class="hero__intro pixel-panel" data-hero-desc>{{ . | markdownify }}</div>{{ end }}
+
+      {{- $about := site.GetPage "about" -}}
+      <div class="hero__actions">
+        <a class="btn" href="{{ partial "main-section-url.html" . }}">
+          {{ i18n "readPosts" | default "阅读文章" }}
+          <span aria-hidden="true">→</span>
+        </a>
+        {{ with $about }}
+        <a class="btn btn--ghost" href="{{ .RelPermalink }}">{{ i18n "aboutMe" | default "关于我" }}</a>
+        {{ end }}
+      </div>
+
+      {{ partial "social-links.html" . }}
+    </div>
+
+    <div class="hero__media-col">
+      <div class="hero-photo-frame" data-hero-frame style="--hero-frame-color: {{ $frameColor }};">
+        <img
+          id="hero-random-photo"
+          src="{{ if gt (len $heroImages) 0 }}{{ index $heroImages 0 }}{{ else }}{{ $fallbackImg }}{{ end }}"
+          onerror="this.onerror=null;this.src='{{ $fallbackImg }}';"
+          alt="{{ $hero.title | default site.Title }}"
+        />
+      </div>
+    </div>
+
+    {{ partial "works.html" . }}
+  </div>
+</section>
+
+<style>
+  .hero__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.85fr);
+    gap: 2.5rem;
+    align-items: center;
+  }
+
+  .hero__media-col {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    min-width: 260px;
+  }
+
+  .hero-photo-frame {
+    width: 100%;
+    max-width: 440px;
+    aspect-ratio: 1 / 1;
+    padding: 14px;
+    background: var(--hero-frame-color, #2b4f67);
+    box-sizing: border-box;
+    display: block;
+  }
+
+  .hero-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  @media (max-width: 900px) {
+    .hero__grid {
+      grid-template-columns: 1fr;
+    }
+    .hero-photo-frame {
+      max-width: 340px;
+    }
+  }
+</style>
+
+<script>
+(() => {
+  const grid = document.querySelector("[data-hero-grid]");
+  if (!grid) return;
+
+  const imgEl = document.getElementById("hero-random-photo");
+  let images = [];
+  try {
+    images = JSON.parse(grid.dataset.heroImages || "[]");
+  } catch (_) {}
+
+  if (imgEl && Array.isArray(images) && images.length > 0) {
+    const lastSrc = sessionStorage.getItem("heroLastPhoto");
+    const pool = images.length > 1 ? images.filter((u) => u !== lastSrc) : images;
+    const picked = pool[Math.floor(Math.random() * pool.length)];
+    imgEl.src = picked;
+    sessionStorage.setItem("heroLastPhoto", picked);
+  }
+})();
+</script>

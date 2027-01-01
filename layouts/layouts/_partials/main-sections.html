@@ -1,0 +1,7 @@
+{{- /* 返回清理后的主内容区块列表：忽略空值，列表为空时回退到 posts。 */ -}}
+{{- $sections := slice -}}
+{{- range site.MainSections -}}
+  {{- with . -}}{{- $sections = $sections | append . -}}{{- end -}}
+{{- end -}}
+{{- if not $sections -}}{{- $sections = slice "posts" -}}{{- end -}}
+{{- return $sections -}}

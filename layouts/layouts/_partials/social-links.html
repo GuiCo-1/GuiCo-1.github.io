@@ -1,0 +1,41 @@
+{{- /* 社交链接：读取 site.Params.social，按固定顺序渲染为图标行。
+     支持 github / email / x / telegram / wechat / weibo / bilibili / zhihu /
+     juejin / youtube / linkedin / mastodon / discord / instagram / steam。
+     只渲染配置了值的项；全部为空时不输出任何内容。 */ -}}
+{{- $social := site.Params.social | default dict -}}
+{{- $labels := dict
+  "github" (i18n "socialGithub" | default "GitHub")
+  "email" (i18n "socialEmail" | default "邮箱")
+  "x" (i18n "socialX" | default "X")
+  "telegram" (i18n "socialTelegram" | default "Telegram")
+  "wechat" (i18n "socialWechat" | default "微信")
+  "weibo" (i18n "socialWeibo" | default "微博")
+  "bilibili" (i18n "socialBilibili" | default "哔哩哔哩")
+  "zhihu" (i18n "socialZhihu" | default "知乎")
+  "juejin" (i18n "socialJuejin" | default "掘金")
+  "youtube" (i18n "socialYoutube" | default "YouTube")
+  "linkedin" (i18n "socialLinkedin" | default "LinkedIn")
+  "mastodon" (i18n "socialMastodon" | default "Mastodon")
+  "discord" (i18n "socialDiscord" | default "Discord")
+  "instagram" (i18n "socialInstagram" | default "Instagram")
+  "steam" (i18n "socialSteam" | default "Steam")
+-}}
+{{- $order := slice "github" "email" "x" "telegram" "wechat" "weibo" "bilibili" "zhihu" "juejin" "youtube" "linkedin" "mastodon" "discord" "instagram" "steam" -}}
+{{- $items := slice -}}
+{{- range $order -}}
+  {{- $key := . -}}
+  {{- with index $social $key -}}
+    {{- $href := . -}}
+    {{- if eq $key "email" -}}{{- $href = printf "mailto:%s" . -}}{{- end -}}
+    {{- $items = $items | append (dict "key" $key "href" $href) -}}
+  {{- end -}}
+{{- end -}}
+{{- with $items }}
+<nav class="social-links" aria-label="{{ i18n "socialLinks" | default "社交链接" }}">
+  {{- range . }}
+  <a class="social-link" href="{{ .href }}" title="{{ index $labels .key | default .key }}" aria-label="{{ index $labels .key | default .key }}"{{ if ne .key "email" }} target="_blank" rel="noopener"{{ end }}>
+    {{- partial "social-icon.html" .key -}}
+  </a>
+  {{- end }}
+</nav>
+{{- end -}}

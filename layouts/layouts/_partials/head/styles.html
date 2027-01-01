@@ -1,0 +1,39 @@
+{{- with site.Params.assets.pixelFont -}}
+{{- if in . "jsdelivr" }}<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>{{ end }}
+<link rel="stylesheet" href="{{ . }}">
+{{- end -}}
+{{- $css := slice
+    (resources.Get "css/tokens.css")
+    (resources.Get "css/base.css")
+    (resources.Get "css/layout.css")
+    (resources.Get "css/components.css")
+    (resources.Get "css/home.css")
+    (resources.Get "css/content.css")
+    (resources.Get "css/archive.css")
+    (resources.Get "css/search.css")
+    (resources.Get "css/error.css")
+    (resources.Get "css/projects.css")
+    (resources.Get "css/links.css")
+    (resources.Get "css/markdown.css")
+    (resources.Get "css/print.css")
+  | resources.Concat "css/main.css"
+  | minify
+  | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<noscript>
+  <style>
+    @media (max-width: 720px) {
+      .site-nav {
+        position: static !important;
+        display: flex !important;
+        flex-wrap: wrap;
+        border-bottom: 0;
+        box-shadow: none;
+        padding: 0;
+      }
+      .menu-toggle {
+        display: none !important;
+      }
+    }
+  </style>
+</noscript>
