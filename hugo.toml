@@ -1,0 +1,28 @@
+baseURL = "https://GuiCo.com/"
+locale = "zh-cn"
+defaultContentLanguage = "zh"
+title = "GuiCo Blog"
+theme = "pixel-blog-hugo"
+enableRobotsTXT = true
+hasCJKLanguage = true      # 中文站点建议开启（字数统计/阅读时长/摘要更准）
+summaryLength = 80         # 以上三行均为示例值，按需调整
+mainSections = ["posts"]   # 主内容区块：首页「最新文章」/归档/相关文章/搜索索引都基于它
+# enableGitInfo = true     # 自动用 Git 提交时间作为「更新于」，见下文
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]   # JSON 供站内搜索使用
+
+[pagination]
+  pagerSize = 8
+[taxonomies]
+  tag = "tags"
+[markup]
+  [markup.goldmark.parser]
+    wrapStandAloneImageWithinParagraph = false   # 图片渲染钩子输出 <figure>，避免被包进 <p>
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    noClasses = false
+  [markup.tableofcontents]     # 右侧大纲层级范围
+    startLevel = 2
+    endLevel = 4

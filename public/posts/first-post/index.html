@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f4f8" data-theme-color><title>My First Blog · GuiCo Blog</title>
+<script>
+  (function () {
+    try {
+      var key = "theme";
+      var theme = localStorage.getItem(key);
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia("(prefers-color-scheme: dark)").matches
+          ? "dark"
+          : "light";
+      }
+      document.documentElement.classList.add("theme-" + theme);
+      document.documentElement.style.colorScheme = theme;
+      var meta = document.querySelector("meta[data-theme-color]");
+      if (meta) {
+        meta.setAttribute("content", theme === "dark" ? "#1a1c2c" : "#f4f4f8");
+      }
+    } catch (err) {
+      document.documentElement.classList.add("theme-light");
+    }
+  })();
+</script>
+
+<meta name="description" content="First and foremost, I&rsquo;m glad that Yuzhou has suggested me to create my own blog. It&rsquo;s an interesting hobby to have my own blog. Accordingly, I will try to make …">
+
+
+
+<link rel="canonical" href="http://localhost:1313/posts/first-post/">
+
+
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="My First Blog">
+<meta property="og:description" content="First and foremost, I&rsquo;m glad that Yuzhou has suggested me to create my own blog. It&rsquo;s an interesting hobby to have my own blog. Accordingly, I will try to make …">
+<meta property="og:url" content="http://localhost:1313/posts/first-post/">
+<meta property="og:site_name" content="GuiCo Blog">
+
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="My First Blog">
+<meta name="twitter:description" content="First and foremost, I&rsquo;m glad that Yuzhou has suggested me to create my own blog. It&rsquo;s an interesting hobby to have my own blog. Accordingly, I will try to make …">
+
+
+<meta property="article:published_time" content="2027-01-01T16:11:10&#43;08:00">
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"GuiCo Blog"},"dateModified":"2027-01-01T16:11:10+08:00","datePublished":"2027-01-01T16:11:10+08:00","description":"First and foremost, I\u0026rsquo;m glad that Yuzhou has suggested me to create my own blog. It\u0026rsquo;s an interesting hobby to have my own blog. Accordingly, I will try to make my blog full of creative and eye-catching contents soon.\nSee you !\n\u0026mdash;Coen\n","headline":"My First Blog","mainEntityOfPage":{"@id":"http://localhost:1313/posts/first-post/","@type":"WebPage"},"name":"My First Blog","url":"http://localhost:1313/posts/first-post/"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"http://localhost:1313/","name":"首页","position":1},{"@type":"ListItem","item":"http://localhost:1313/posts/","name":"","position":2},{"@type":"ListItem","item":"http://localhost:1313/posts/first-post/","name":"My First Blog","position":3}]}</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fusion-pixel-12px-proportional-sc@5.3.0/index.css"><link rel="stylesheet" href="/css/main.min.af81e1052bd56555ae55a16b11aed7d6f00b0b932d958f26213bf7871098b3ad.css" integrity="sha256-r4HhBSvVZVWuVaFrEa7X1vALC5MtlY8mITv3hxCYs60=">
+<noscript>
+  <style>
+    @media (max-width: 720px) {
+      .site-nav {
+        position: static !important;
+        display: flex !important;
+        flex-wrap: wrap;
+        border-bottom: 0;
+        box-shadow: none;
+        padding: 0;
+      }
+      .menu-toggle {
+        display: none !important;
+      }
+    }
+  </style>
+</noscript>
+
+
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到正文</a>
+  <header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="/">
+      
+      <span class="brand__name">GuiCo Blog</span>
+    </a>
+
+    <nav id="site-nav" class="site-nav" aria-label="主导航">
+      <a href="/">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+    <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+
+            <span>首页</span>
+          </a><a href="/posts/" aria-current="page">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"></path>
+    <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>
+
+            <span>博客</span>
+          </a><a href="/tags/">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path>
+    <circle cx="7.5" cy="7.5" r=".5" fill="currentColor"></circle></svg>
+
+            <span>标签</span>
+          </a><a href="/archives/">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="5" x="2" y="3" rx="1"></rect>
+    <path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"></path>
+    <path d="M10 12h4"></path></svg>
+
+            <span>归档</span>
+          </a>
+    </nav>
+
+    <div class="site-header__actions">
+      
+      <button
+  type="button"
+  class="icon-btn theme-toggle"
+  data-theme-toggle
+  aria-label="切换主题"
+  aria-pressed="false"
+>
+  <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+  </svg>
+  <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="12" r="4"></circle>
+    <path d="M12 2v2"></path>
+    <path d="M12 20v2"></path>
+    <path d="m4.93 4.93 1.41 1.41"></path>
+    <path d="m17.66 17.66 1.41 1.41"></path>
+    <path d="M2 12h2"></path>
+    <path d="M20 12h2"></path>
+    <path d="m6.34 17.66-1.41 1.41"></path>
+    <path d="m19.07 4.93-1.41 1.41"></path>
+  </svg>
+</button>
+
+      <button
+        type="button"
+        class="icon-btn menu-toggle"
+        data-menu-toggle
+        data-label-open="打开菜单"
+        data-label-close="关闭菜单"
+        aria-label="打开菜单"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12h16"></path>
+          <path d="M4 18h16"></path>
+          <path d="M4 6h16"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main id="main-content" class="site-main">
+    <div class="container">
+      <div class="post-layout">
+    
+    <aside class="post-aside" aria-label="目录">
+      <nav class="toc pixel-panel" aria-label="目录">
+  <p class="toc__title">目录</p>
+  <nav id="TableOfContents"></nav>
+</nav>
+    </aside>
+    
+
+    <article class="post post-main">
+      <header class="post-header">
+        <h1 class="post-title">My First Blog</h1>
+        <div class="post-meta">
+  
+  <time datetime="2027-01-01">2027-01-01</time>
+  
+  <span>43 字 · 1 分钟阅读</span>
+  
+</div>
+
+        
+        
+      </header>
+
+      <div class="post-content"><p>First and foremost, I&rsquo;m glad that <strong style="color:rgb(14, 239, 255);">Yuzhou</strong> has suggested me to create my own blog.
+It&rsquo;s an interesting hobby to have my own blog.
+Accordingly, I will try to make my blog full of creative and eye-catching contents soon.</p>
+<p>See you !</p>
+<p>&mdash;Coen</p>
+<figure class="md-figure"><img
+      src="/image/zoro-full-body-1.jpg"
+      alt="Roronoa Zoro"
+      loading="lazy"
+      decoding="async"
+    >
+</figure>
+</div>
+
+      
+
+
+      <footer class="post-footer">
+        
+        <a href="/posts/second-post/">← </a>
+        
+        
+      </footer>
+    </article>
+  </div>
+
+    </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__left">
+      <span>© 2027 GuiCo Blog</span>
+      
+      <a class="footer-social" href="/index.xml" aria-label="RSS 订阅" title="RSS">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 11a9 9 0 0 1 9 9"></path>
+          <path d="M4 4a16 16 0 0 1 16 16"></path>
+          <circle cx="5" cy="19" r="1"></circle>
+        </svg>
+      </a>
+      
+      <div class="footer-social-links"></div>
+      <div class="footer-beian">
+        
+        
+      </div>
+    </div>
+    <p>Powered by <a href="https://gohugo.io" target="_blank" rel="noopener">Hugo</a> · Theme <a href="https://github.com/LittleWin8/pixel-blog-hugo" target="_blank" rel="noopener">pixel-blog-hugo</a></p>
+  </div>
+</footer>
+
+  <button
+  type="button"
+  class="icon-btn back-to-top"
+  data-back-to-top
+  aria-label="回到顶部"
+>
+  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="m18 15-6-6-6 6"></path>
+  </svg>
+</button>
+
+  <script>
+    window.__COPY_I18N__ = {"copied":"已复制","copy":"复制","copyLabel":"复制代码"};
+  </script>
+  <script src="/js/main.f9cd3d68c31e9cc4240bad0027b94aec9f3197e0244fd0be96535ffb916da000.js" integrity="sha256-&#43;c09aMMenMQkC60AJ7lK7J8xl&#43;AkT9C&#43;llNf&#43;5FtoAA=" defer></script>
+
+</body>
+</html>
