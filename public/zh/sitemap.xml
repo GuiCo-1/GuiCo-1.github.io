@@ -18,15 +18,20 @@
                 href="http://localhost:1313/en/"
                 />
   </url><url>
+    <loc>http://localhost:1313/tags/life/</loc>
+    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/music/</loc>
+    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/posts/first-post/</loc>
     <lastmod>2027-01-01T16:11:10+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/second-post/</loc>
     <lastmod>2027-01-01T16:11:10+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/archives/</loc>
-  </url><url>
     <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
@@ -37,6 +42,11 @@
                 hreflang="en-us"
                 href="http://localhost:1313/en/tags/"
                 />
+  </url><url>
+    <loc>http://localhost:1313/posts/firstsong-share/</loc>
+    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/archives/</loc>
   </url><url>
     <loc>http://localhost:1313/about/</loc>
     <xhtml:link
