@@ -1,31 +1,36 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-	<channel>
-		<title>GuiCo Blog</title>
-		<link>http://localhost:1313/posts/</link>
-		<description>Recent content on GuiCo Blog</description>
-		<generator>Hugo</generator>
-		<language>zh-cn</language>
-		
-		
-		
-		
-			<lastBuildDate>Fri, 01 Jan 2027 16:11:10 +0800</lastBuildDate>
-		
-			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>My First Blog</title>
-				<link>http://localhost:1313/posts/first-post/</link>
-				<pubDate>Fri, 01 Jan 2027 16:11:10 +0800</pubDate>
-				<guid>http://localhost:1313/posts/first-post/</guid>
-				<description>&lt;p&gt;First and foremost, I&amp;rsquo;m glad that &lt;strong style=&#34;color:rgb(14, 239, 255);&#34;&gt;Yuzhou&lt;/strong&gt; has suggested me to create my own blog.&#xA;It&amp;rsquo;s an interesting hobby to have my own blog.&#xA;Accordingly, I will try to make my blog full of creative and eye-catching contents soon.&lt;/p&gt;&#xA;&lt;p&gt;See you !&lt;/p&gt;&#xA;&lt;p&gt;&amp;mdash;Coen&lt;/p&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/zoro-full-body-1.jpg&#34; alt=&#34;Roronoa Zoro&#34;&gt;</description>
-			</item>
-			<item>
-				<title>My Second Blog</title>
-				<link>http://localhost:1313/posts/second-post/</link>
-				<pubDate>Fri, 01 Jan 2027 16:11:10 +0800</pubDate>
-				<guid>http://localhost:1313/posts/second-post/</guid>
-				<description>&lt;p&gt;Hi there!&lt;/p&gt;&#xA;&lt;p&gt;I&amp;rsquo;m learning way to publish a new post. So of course this is the post for testing purpose.&lt;/p&gt;&#xA;&lt;p&gt;Have a nice day!&lt;/p&gt;&#xA;&lt;p&gt;&amp;mdash; Coen&lt;/p&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/little-boy.jpg&#34; alt=&#34;Roronoa Zoro&#34;&gt;</description>
-			</item>
-	</channel>
+  <channel>
+    <title>GuiCo Blog :: </title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content — pixel-blog-hugo 主题 · 示例站点</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    
+    <lastBuildDate>Fri, 01 Jan 2027 16:11:10 +0800</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My Second Blog</title>
+      <link>http://localhost:1313/posts/second-post/</link>
+      <pubDate>Fri, 01 Jan 2027 16:11:10 +0800</pubDate>
+      <author>鬼鬼Coen</author>
+      <guid>http://localhost:1313/posts/second-post/</guid>
+      <description>Hi there!
+I&rsquo;m learning way to publish a new post. So of course this is the post for testing purpose.
+Have a nice day!
+&mdash; Coen
+</description>
+    </item>
+    <item>
+      <title>My First Blog</title>
+      <link>http://localhost:1313/posts/first-post/</link>
+      <pubDate>Fri, 01 Jan 2027 16:11:10 +0800</pubDate>
+      <author>鬼鬼Coen</author>
+      <guid>http://localhost:1313/posts/first-post/</guid>
+      <description>First and foremost, I&rsquo;m glad that Yuzhou has suggested me to create my own blog. It&rsquo;s an interesting hobby to have my own blog. Accordingly, I will try to make my blog full of creative and eye-catching contents soon.
+See you !
+&mdash;Coen
+</description>
+    </item>
+  </channel>
 </rss>
