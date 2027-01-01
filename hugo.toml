@@ -72,15 +72,15 @@ summaryLength = 80
 这个部落格纯耍废小天地
 """
 
-# 右侧 1:1 随机照片配置（放在 static/images/hero-random/ 下）
+# 右侧 1:1 随机照片配置（放在 static/images/ 下）
   hero_images = [
-    "/random/gai-fan.jpg",
-    "/random/shabuyo.jpg",
-    "/random/mall.jpg",
-    "/random/loklok.jpg",
-    "/random/pan-mee.jpg",
-    "/random/nasi-lemak.jpg",
-    "/random/ice-cream.jpg"
+    "/images/gai-fan.jpg",
+    "/images/shabuyo.jpg",
+    "/images/mall.jpg",
+    "/images/loklok.jpg",
+    "/images/pan-mee.jpg",
+    "/images/nasi-lemak.jpg",
+    "/images/ice-cream.jpg"
   ]
   hero_frame_color = "#2b4f67" # 图中蓝灰色边框近似值，可按实际主题变量替换
 
@@ -97,15 +97,15 @@ Birthday: July 30 (Leo)
 This blog is purely my skibidi corner 💀💀
 """
 
-# 右侧 1:1 随机照片配置（放在 static/images/hero-random/ 下）
+# 右侧 1:1 随机照片配置（放在 static/images/ 下）
   hero_images = [
-    "/random/gai-fan.jpg",
-    "/random/shabuyo.jpg",
-    "/random/mall.jpg",
-    "/random/loklok.jpg",
-    "/random/pan-mee.jpg",
-    "/random/nasi-lemak.jpg",
-    "/random/ice-cream.jpg"
+    "/images/gai-fan.jpg",
+    "/images/shabuyo.jpg",
+    "/images/mall.jpg",
+    "/images/loklok.jpg",
+    "/images/pan-mee.jpg",
+    "/images/nasi-lemak.jpg",
+    "/images/ice-cream.jpg"
   ]
   hero_frame_color = "#2b4f67" # 图中蓝灰色边框近似值，可按实际主题变量替换
 
