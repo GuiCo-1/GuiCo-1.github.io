@@ -12,4 +12,4 @@ Have a nice day!
 
 --- Coen
 
-![Roronoa Zoro](/image/little-boy.jpg)
+![Roronoa Zoro](/images/little-boy.jpg)

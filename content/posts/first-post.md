@@ -11,4 +11,4 @@ See you !
 
 ---Coen
 
-![Roronoa Zoro](/image/zoro-full-body-1.jpg)
+![Roronoa Zoro](/images/zoro-full-body-1.jpg)

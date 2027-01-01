@@ -3,9 +3,9 @@
   <channel>
     <title>GuiCo Blog :: </title>
     <link>http://localhost:1313/posts/</link>
-    <description>Recent content </description>
+    <description>Recent content — pixel-blog-hugo theme · demo site</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>en</language>
+    <language>en-us</language>
     
     <lastBuildDate>Fri, 01 Jan 2027 16:11:10 +0800</lastBuildDate>
     <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
@@ -13,7 +13,7 @@
       <title>My Second Blog</title>
       <link>http://localhost:1313/posts/second-post/</link>
       <pubDate>Fri, 01 Jan 2027 16:11:10 +0800</pubDate>
-      
+      <author>鬼鬼Coen</author>
       <guid>http://localhost:1313/posts/second-post/</guid>
       <description>Hi there!
 I&rsquo;m learning way to publish a new post. So of course this is the post for testing purpose.
@@ -25,7 +25,7 @@ Have a nice day!
       <title>My First Blog</title>
       <link>http://localhost:1313/posts/first-post/</link>
       <pubDate>Fri, 01 Jan 2027 16:11:10 +0800</pubDate>
-      
+      <author>鬼鬼Coen</author>
       <guid>http://localhost:1313/posts/first-post/</guid>
       <description>First and foremost, I&rsquo;m glad that Yuzhou has suggested me to create my own blog. It&rsquo;s an interesting hobby to have my own blog. Accordingly, I will try to make my blog full of creative and eye-catching contents soon.
 See you !
