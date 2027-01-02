@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GuiCo Blog :: English</title>
+    <link>http://localhost:1313/en/tags/english/</link>
+    <description>Recent content — pixel-blog-hugo theme · demo site</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    
+    <lastBuildDate>Sat, 02 Jan 2027 16:11:10 +0800</lastBuildDate>
+    <atom:link href="http://localhost:1313/en/tags/english/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>English Vocabulary 1</title>
+      <link>http://localhost:1313/en/posts/english-vocab/</link>
+      <pubDate>Sat, 02 Jan 2027 16:11:10 +0800</pubDate>
+      <author>鬼鬼Coen</author>
+      <guid>http://localhost:1313/en/posts/english-vocab/</guid>
+      <description>A for apple
+B for Boy
+C for elephant
+</description>
+    </item>
+  </channel>
+</rss>

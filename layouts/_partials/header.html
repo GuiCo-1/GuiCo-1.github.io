@@ -12,7 +12,9 @@
       {{ range $nav }}
         {{- $url := .url -}}
         {{- $show := true -}}
-        {{- if and $url (hasPrefix $url "/") -}}
+        {{- if eq .key "navTags" -}}
+          {{- $url = "/tags/" | relLangURL -}}
+        {{- else if and $url (hasPrefix $url "/") -}}
           {{- with site.GetPage $url -}}
             {{- $url = .RelPermalink -}}
           {{- else -}}

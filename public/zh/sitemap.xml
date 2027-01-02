@@ -3,10 +3,26 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
+    <lastmod>2027-01-02T16:11:10+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="http://localhost:1313/en/posts/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/posts/christmas-eve/</loc>
+    <lastmod>2027-01-02T16:11:10+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/creation/</loc>
+    <lastmod>2027-01-02T16:11:10+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
+    <lastmod>2027-01-02T16:11:10+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
@@ -18,20 +34,8 @@
                 href="http://localhost:1313/en/"
                 />
   </url><url>
-    <loc>http://localhost:1313/tags/life/</loc>
-    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/music/</loc>
-    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/first-post/</loc>
-    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/second-post/</loc>
-    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
+    <lastmod>2027-01-02T16:11:10+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
@@ -41,6 +45,51 @@
                 rel="alternate"
                 hreflang="en-us"
                 href="http://localhost:1313/en/tags/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/tags/%E4%B8%AD%E6%96%87chinese/</loc>
+    <lastmod>2027-01-02T16:11:10+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/life/</loc>
+    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/tags/life/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="http://localhost:1313/en/tags/life/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/tags/music/</loc>
+    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/first-post/</loc>
+    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/posts/first-post/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="http://localhost:1313/en/posts/first-post/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/posts/second-post/</loc>
+    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/posts/second-post/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="http://localhost:1313/en/posts/second-post/"
                 />
   </url><url>
     <loc>http://localhost:1313/posts/firstsong-share/</loc>

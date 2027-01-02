@@ -7,19 +7,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     
-    <lastBuildDate>Fri, 01 Jan 2027 16:11:10 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 16:11:10 +0800</lastBuildDate>
     <atom:link href="http://localhost:1313/en/tags/life/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>歌曲分享1</title>
-      <link>http://localhost:1313/en/posts/firstsong-share/</link>
-      <pubDate>Fri, 01 Jan 2027 16:11:10 +0800</pubDate>
+      <title>English Vocabulary 1</title>
+      <link>http://localhost:1313/en/posts/english-vocab/</link>
+      <pubDate>Sat, 02 Jan 2027 16:11:10 +0800</pubDate>
       <author>鬼鬼Coen</author>
-      <guid>http://localhost:1313/en/posts/firstsong-share/</guid>
-      <description>落花流水►落花流水 作詞：陳蝶衣 作曲：姚敏
-我像落花隨著流水　隨著流水飄向人海
-人海茫茫不知身何在
-總覺得缺少一個愛
-我像落花隨著流水
+      <guid>http://localhost:1313/en/posts/english-vocab/</guid>
+      <description>A for apple
+B for Boy
+C for elephant
 </description>
     </item>
   </channel>

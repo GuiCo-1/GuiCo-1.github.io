@@ -5,11 +5,11 @@
 
   <ul class="tag-cloud">
     {{ range .Pages }}
-    <li>
-      <a class="pixel-card tag-cloud__item" href="{{ .RelPermalink }}">
-        {{ .Title }} <span class="tag-cloud__count">{{ len .Pages }}</span>
-      </a>
-    </li>
+      <li>
+        <a class="pixel-card tag-cloud__item" href="{{ .RelPermalink | relLangURL }}">
+          {{ .Title }} <span class="tag-cloud__count">{{ len .Pages }}</span>
+        </a>
+      </li>
     {{ end }}
   </ul>
 {{ end }}

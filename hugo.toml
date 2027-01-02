@@ -221,7 +221,7 @@ This blog is purely my skibidi corner 💀💀
 [[params.nav]]
   key = "navTags"
   name = "标签"
-  url = "/tags/"
+  url = "/zh/tags/"
   icon = "tags"
 [[params.nav]]
   key = "navArchives"
