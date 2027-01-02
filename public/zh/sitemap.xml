@@ -50,6 +50,19 @@
     <loc>http://localhost:1313/tags/%E4%B8%AD%E6%96%87chinese/</loc>
     <lastmod>2027-01-02T16:11:10+08:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/posts/second-post/</loc>
+    <lastmod>2027-01-01T17:11:10+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/posts/second-post/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="http://localhost:1313/en/posts/second-post/"
+                />
+  </url><url>
     <loc>http://localhost:1313/tags/life/</loc>
     <lastmod>2027-01-01T16:11:10+08:00</lastmod>
     <xhtml:link
@@ -77,19 +90,6 @@
                 rel="alternate"
                 hreflang="en-us"
                 href="http://localhost:1313/en/posts/first-post/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/posts/second-post/</loc>
-    <lastmod>2027-01-01T16:11:10+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="http://localhost:1313/posts/second-post/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="http://localhost:1313/en/posts/second-post/"
                 />
   </url><url>
     <loc>http://localhost:1313/posts/firstsong-share/</loc>
