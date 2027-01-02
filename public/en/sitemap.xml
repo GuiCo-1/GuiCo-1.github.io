@@ -14,6 +14,18 @@
                 href="http://localhost:1313/en/about/"
                 />
   </url><url>
+    <loc>http://localhost:1313/en/links/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/links/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="http://localhost:1313/en/links/"
+                />
+  </url><url>
     <loc>http://localhost:1313/en/</loc>
     <xhtml:link
                 rel="alternate"
