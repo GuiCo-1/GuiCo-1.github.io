@@ -12,11 +12,15 @@
       {{ range $nav }}
         {{- $url := .url -}}
         {{- $show := true -}}
-        {{- if and $url (hasPrefix $url "/") (ne .key "navPosts") -}}
+        {{- if and $url (hasPrefix $url "/") -}}
           {{- with site.GetPage $url -}}
             {{- $url = .RelPermalink -}}
           {{- else -}}
-            {{- $show = false -}}
+            {{- if eq .key "navPosts" -}}
+              {{- $url = $url | relLangURL -}}
+            {{- else -}}
+              {{- $show = false -}}
+            {{- end -}}
           {{- end -}}
         {{- end -}}
         {{- if $show -}}
